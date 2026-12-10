@@ -2,10 +2,10 @@
 
 # Hi, I'm Rayen 👋
 
-### Software Engineer · Full-Stack & Automation · Tunisia 🇹🇳
+### Software Engineer · Web Dev · AI · Tunisia 🇹🇳
 
 <a href="https://github.com/Rayen-Slouma">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Building+ERP+systems+for+manufacturing;Full-stack+web+platforms+end+to+end;Microservices+%26+event-driven+architecture;Automation+pipelines+with+Python+%26+AI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Automation+%26+AI+pipelines;ERP+systems+for+manufacturing;Websites+for+business+%26+reach;Open-source+%26+self-hosted+AI" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -19,36 +19,58 @@
 
 ## 🧑‍💻 About me
 
-I'm a software engineer who enjoys building technology that makes everyday work simpler. I like taking a messy real-world process and turning it into a clean, reliable system, from the database schema to the screen people use every day.
-
-- 🏭 Currently building a **self-hosted ERP** for a multi-factory textile manufacturing group
-- 🎟️ Built an **event ticketing platform** with signed QR-code tickets and multi-role access
-- 🤖 Automating business workflows and **AI-driven content pipelines** with Python
-- 🌱 Always up for a challenge and a hard problem to solve
+I'm a software engineer who builds systems that save people time. I take messy, manual, real-world processes and turn them into clean software that runs on its own, from the database schema to the screen people use every day.
 
 ---
 
-## 💼 What I've been working on
+## 💼 What I do
 
-**🏭 Manufacturing ERP** · *Node.js · Express · PostgreSQL · HTMX · Docker*
-- Modular-monolith ERP used daily across several factories, each a separate legal entity
-- Production planning board, time standards, sales forecasting, dashboards and Excel exports
-- Multi-tenant data model, role-based access control, full audit journal and 400+ automated tests
-- A read-only AI connector (MCP) so managers can query production data in plain language
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**🎟️ Event ticketing platform** · *Next.js 15 · React 19 · Express · MongoDB · Nginx*
-- Ticket sales and management with cryptographically signed QR codes and on-site scanning
-- Four user roles with role-based access control, rate limiting, a security audit and Docker deployment
+### 🤖 Automation & AI
+- End-to-end pipelines that run daily without manual work
+- AI-driven content generation: scripting, voice-over, editing and publishing
+- Business workflow automation: email, orders and spreadsheets with n8n and Python
 
-**🤖 Business automation** · *Python · n8n · Google Sheets API*
-- Automated e-commerce order and receipt processing from email into Google Sheets
-- Workflows orchestrated in n8n to replace repetitive manual work
+<sub>`Python` `n8n` `LLMs` `TTS` `FFmpeg`</sub>
 
-**🎬 AI video pipeline** · *Python · TTS · FFmpeg*
-- Fully automated pipeline that scripts, narrates, edits and uploads short-form videos daily, with analytics feeding back into the next day's content
+</td>
+<td width="50%" valign="top">
 
-**☁️ Microservices** · *Spring Boot · Spring Cloud · Eureka · Prometheus · Grafana*
-- Service discovery, centralized config, API gateway and monitoring dashboards
+### 🏭 ERP for manufacturing
+- Self-hosted ERP running daily across several factories
+- Production planning, time standards, forecasting, dashboards and exports
+- Multi-tenant data, role-based access, audit trail and an AI assistant connector
+
+<sub>`Node.js` `PostgreSQL` `HTMX` `Docker`</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 Websites for business & reach
+- Modern, responsive websites that help businesses get found and win customers
+- Full platforms when a site isn't enough: ticketing, booking, e-commerce
+- Deployment, hosting and security handled end to end
+
+<sub>`Next.js` `React` `Tailwind` `Express` `MongoDB`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 🔓 Open-source & self-hosted AI
+- Running AI on your own hardware: private, zero-cost and no vendor lock-in
+- Local models for text, voice and images wired into real workflows
+- Self-hosted tooling on Docker and Linux servers
+
+<sub>`Local LLMs` `Docker` `Linux` `MCP`</sub>
+
+</td>
+</tr>
+</table>
 
 ---
 
