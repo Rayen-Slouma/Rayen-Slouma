@@ -11,7 +11,6 @@
 <br/>
 
 <a href="https://www.linkedin.com/in/rayen-slouma" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/Rayen-Slouma?tab=repositories"><img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
 
 </div>
 
@@ -91,67 +90,6 @@ I'm a software engineer who builds systems that save people time. I take messy, 
 <img src="https://skillicons.dev/icons?i=docker,nginx,aws,linux,prometheus,grafana,git,githubactions&perline=10" alt="Tools"/>
 
 </div>
-
----
-
-## 🚀 Featured open-source projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🌿 [E-Commerce CQRS Platform](https://github.com/Rayen-Slouma/ecommerce-cqrs-platform)
-Plant-nursery e-commerce built as microservices behind an API gateway, using **CQRS, event sourcing and DDD**.
-
-`Java` `JavaScript` `Docker` `Microservices`
-
-</td>
-<td width="50%" valign="top">
-
-### 🎬 [Halal Shorts Pipeline](https://github.com/Rayen-Slouma/halal-shorts-pipeline)
-Zero-cost local pipeline that **writes, narrates, edits and publishes** one family-friendly YouTube Short per day, with compliance checks before render.
-
-`Python` `Automation` `Video`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔧 [Universal Test Box](https://github.com/Rayen-Slouma/universal-test-box)
-Predictive-maintenance platform for modular industrial test boxes, with **role-based access**, machine management and analytics.
-
-`Next.js` `TypeScript` `Tailwind`
-
-</td>
-<td width="50%" valign="top">
-
-### 🎓 [Exam Session Manager](https://github.com/Rayen-Slouma/Gestion-Sessions)
-Web app that streamlines **scheduling and supervising university exams**, with dedicated interfaces for admins, teachers and students.
-
-`React` `Node.js` `MongoDB`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🍳 [Cheffy](https://github.com/Rayen-Slouma/cheffy)
-Mobile-first app for zero-prep luxury meal kits, with smooth animations and a polished UI.
-
-`React` `Vite` `Tailwind` `Framer Motion`
-
-</td>
-<td width="50%" valign="top">
-
-### 💎 [GEMS](https://github.com/Rayen-Slouma/GEMS-backend)
-Full-stack application with a **NestJS + TypeORM** [backend](https://github.com/Rayen-Slouma/GEMS-backend) and an **Angular** [frontend](https://github.com/Rayen-Slouma/GEMS-frontend).
-
-`NestJS` `Angular` `TypeScript`
-
-</td>
-</tr>
-</table>
 
 ---
 
